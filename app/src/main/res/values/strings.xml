@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DailyThumb</string>
+    <string name="accessibility_service_label">DailyThumb Auto-Send</string>
+    <string name="accessibility_service_description">Watches only WhatsApp and WhatsApp Business during a scheduled or test send to tap the Send button automatically and return to Home. Reads no other apps or personal data.</string>
+
+    <string name="header_subtitle">Automated daily WhatsApp check-in</string>
+    <string name="daily_send_title">Daily Auto-Send</string>
+    <string name="daily_send_active">Scheduled for next allowed day</string>
+    <string name="daily_send_paused">Schedule paused</string>
+    <string name="daily_send_no_days">Select at least one day below</string>
+
+    <string name="section_schedule">Schedule</string>
+    <string name="section_message">Recipient &amp; Message</string>
+    <string name="section_permissions">Readiness Checklist</string>
+
+    <string name="label_phone_number">WhatsApp number (with country code)</string>
+    <string name="placeholder_phone_number">91XXXXXXXXXX</string>
+    <string name="helper_phone_number">Digits only with country code, no + or spaces</string>
+    <string name="error_phone_invalid">Enter a valid WhatsApp number with country code (7–15 digits).</string>
+
+    <string name="label_message_text">Message text</string>
+    <string name="placeholder_message_text">👍</string>
+    <string name="error_message_empty">Message text cannot be empty.</string>
+
+    <string name="label_whatsapp_app">WhatsApp App</string>
+    <string name="option_whatsapp_standard">WhatsApp</string>
+    <string name="option_whatsapp_business">Business</string>
+
+    <string name="label_send_time">Send Time</string>
+    <string name="label_change_time">Change</string>
+    <string name="label_repeat_days">Active Days</string>
+    <string name="helper_sunday_off">Sunday is off by default; only highlighted days are scheduled.</string>
+
+    <string name="button_send_test_now">Send test now</string>
+    <string name="button_sending_test">Opening WhatsApp…</string>
+
+    <string name="status_title">Last Result</string>
+    <string name="status_sent">Sent</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_needs_tap">Needs tap</string>
+    <string name="status_never">No sends yet</string>
+    <string name="status_never_detail">Use “Send test now” or enable the daily schedule.</string>
+
+    <string name="perm_exact_alarm_title">Exact Alarm</string>
+    <string name="perm_exact_alarm_desc">Required on Android 12+ to fire at the exact minute.</string>
+    <string name="perm_notifications_title">Notifications</string>
+    <string name="perm_notifications_desc">Alerts you to tap &amp; send if the phone is locked.</string>
+    <string name="perm_accessibility_title">Accessibility Service</string>
+    <string name="perm_accessibility_desc">Taps the WhatsApp Send button and returns Home.</string>
+    <string name="perm_battery_title">Battery Optimization Off</string>
+    <string name="perm_battery_desc">Prevents Android from delaying background alarms.</string>
+    <string name="button_fix">Fix</string>
+    <string name="label_granted">Ready</string>
+
+    <string name="privacy_note">Privacy: The accessibility service reads only the WhatsApp package (com.whatsapp / com.whatsapp.w4b) during active sends and nothing else. No data leaves your device.</string>
+
+    <string name="notif_channel_name">DailyThumb Fallback Alerts</string>
+    <string name="notif_channel_desc">High-priority alerts when manual tap is needed to send your WhatsApp message.</string>
+    <string name="notif_tap_to_send_title">Tap to send %1$s</string>
+    <string name="notif_tap_to_send_body">Auto-send could not complete (%1$s). Tap to open WhatsApp chat.</string>
+    <string name="reason_phone_locked">phone is locked</string>
+    <string name="reason_button_not_found">Send button not found within 15s</string>
+    <string name="reason_service_off">Accessibility Service is off</string>
+    <string name="reason_whatsapp_missing">WhatsApp could not be opened</string>
+
+    <string name="dialog_time_picker_title">Choose daily send time</string>
+    <string name="dialog_confirm">Set Time</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="cd_toggle_theme">Toggle dark mode</string>
+</resources>

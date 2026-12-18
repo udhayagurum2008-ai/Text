@@ -1,0 +1,6 @@
+{
+  "name": "DailyThumb",
+  "description": "Automatically send a daily WhatsApp message on selected days at your chosen time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
